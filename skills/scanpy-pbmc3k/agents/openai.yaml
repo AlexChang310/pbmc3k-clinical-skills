@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scanpy PBMC 3k 临床读图课"
+  short_description: "用 Scanpy 复现经典 PBMC 3k 分析，检查过滤、邻域、聚类和标志基因"
+  default_prompt: "用 $scanpy-pbmc3k 复现 PBMC 3k 并逐步讲解关键参数。"

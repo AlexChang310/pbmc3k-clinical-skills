@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seurat 单细胞临床读图课"
+  short_description: "用公开 PBMC 3k 数据复现 Seurat 教程，逐图讲解质控、聚类与注释"
+  default_prompt: "用 $seurat-scrna 从公开数据开始复现 PBMC 教程，逐步解释图形和阈值。"

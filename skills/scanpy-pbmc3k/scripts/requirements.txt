@@ -1,0 +1,12 @@
+scanpy==1.11.5
+anndata==0.12.19
+numpy==2.3.5
+scipy==1.18.1
+numba==0.68.1
+scikit-misc==0.5.3
+igraph==0.11.9
+leidenalg==0.10.2
+matplotlib==3.10.8
+pandas==2.2.3
+scikit-learn==1.7.2
+umap-learn==0.5.9.post2

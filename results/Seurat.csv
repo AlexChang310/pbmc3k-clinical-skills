@@ -1,0 +1,10 @@
+cluster,candidate,cells
+0,Naive CD4 T,684
+1,CD14+ Mono,481
+2,Memory CD4 T,476
+3,B,344
+4,CD8 T,291
+5,FCGR3A+ Mono,162
+6,NK,155
+7,DC,32
+8,Platelet,13

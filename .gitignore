@@ -1,0 +1,13 @@
+cache/
+*_run/
+comparison/
+.venv/
+__pycache__/
+*.pyc
+*.rds
+*.RDS
+*.h5ad
+.Rhistory
+.RData
+.Renviron
+.env
